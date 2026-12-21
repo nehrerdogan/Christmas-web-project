@@ -197,6 +197,52 @@ body {
     margin-bottom: 6px;
 }
 
+/* Tarifler Tablosu */
+.tarif-alan {
+    display: flex;
+    justify-content: center;
+    padding: 24px 60px 40px 60px;
+}
+
+.tablo-kutu {
+    width: 100%;
+    max-width: 900px;
+    background-color: #223634;
+    border: 1px solid #3f5c59;
+    border-radius: 10px;
+    padding: 24px;
+    overflow-x: auto;
+}
+
+.tablo-kutu h2 {
+    margin: 0 0 16px 0;
+    font-size: 20px;
+    color: #f7ece1;
+}
+
+.tarif-tablosu {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.tarif-tablosu th,
+.tarif-tablosu td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #3f5c59;
+}
+
+.tarif-tablosu th {
+    background-color: #1b2c2a;
+    color: #e0b892;
+    font-weight: bold;
+}
+
+.tarif-tablosu tbody tr:hover {
+    background-color: #2a4240;
+}
+
 /* Alt Bilgi */
 .alt-bilgi {
     text-align: center;
@@ -215,7 +261,8 @@ body {
     }
 
     .ana-alan,
-    .noel-alan {
+    .noel-alan,
+    .tarif-alan {
         flex-direction: column;
         align-items: center;
         gap: 28px;
@@ -225,7 +272,8 @@ body {
     .agac-kutu,
     .dilek-formu,
     .noel-gorsel-kutu,
-    .noel-bilgi {
+    .noel-bilgi,
+    .tablo-kutu {
         width: 100%;
         max-width: 420px;
     }
