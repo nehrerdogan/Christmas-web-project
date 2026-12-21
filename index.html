@@ -2,12 +2,13 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yılbaşı Sitesi</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <nav class="navbar">
-        <!-- Sol: Logo -->
         <a href="index.html" class="logo">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
                 <path d="M12 2L5 11H8.5L4 17H10.5V22H13.5V17H20L15.5 11H19L12 2Z" fill="#e0b892"/>
@@ -15,15 +16,44 @@
             <span>Yılbaşı 2027</span>
         </a>
 
-        <!-- Sağ/Orta: Menü ve Ayraçlar -->
         <div class="nav-sag">
             <a href="index.html" class="nav-link">Ana Sayfa</a>
             <span class="ayrac"></span>
-            <a href="gelenekler.html" class="nav-link">Gelenekler</a>
+            <a href="noelbaba.html" class="nav-link">Noel Baba</a>
             <span class="ayrac"></span>
-            <a href="hakkimizda.html" class="nav-link">Hakkımızda</a>
+            <a href="hakkimda.html" class="nav-link">Hakkımızda</a>
             <a href="iletisim.html" class="nav-buton">İletişim</a>
         </div>
     </nav>
+
+    <header class="ust-baslik">
+        <span class="etiket">YENİ YIL DİLEK KÖŞESİ</span>
+        <h1>2027'ye Bir Dilek Bırak</h1>
+        <div class="cizgi"></div>
+    </header>
+
+    <main class="ana-alan">
+        <div class="agac-kutu">
+            <img src="images/agac2.png" alt="Yılbaşı ağacı" class="agac-gorsel">
+        </div>
+
+        <form class="dilek-formu" action="#" method="post">
+            <h3>Dileğini Yaz</h3>
+            <p class="form-aciklama">Kısa bir not bırak, yeni yıla sıcak bir iz düşsün.</p>
+
+            <label for="isim">Adın</label>
+            <input type="text" id="isim" name="isim" placeholder="Örn: Nehir">
+
+            <label for="dilek">2027 Dileğin</label>
+            <textarea id="dilek" name="dilek" rows="4" placeholder="Yeni yıldan ne diliyorsun?" required></textarea>
+
+            <button type="submit" class="nav-buton">Dileği As</button>
+        </form>
+    </main>
+
+    <footer class="alt-bilgi">
+        <span> Mutlu ve sağlıklı bir 2027 dileriz </span>
+    </footer>
+
 </body>
 </html>
